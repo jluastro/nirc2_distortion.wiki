@@ -2,7 +2,7 @@
 
 This is intended to be a repository for NIRC2 distortion solutions. Please submit and issue or email jessica.lu [at] hawaii.edu with questions.
 
-* [Cite](#Acknowledgements)
+* [Cite](#cite)
 
 ***
 
@@ -54,7 +54,7 @@ See [Yelda et al. 2010](https://ui.adsabs.harvard.edu/#abs/2010ApJ...725..331Y/a
 * 9.952 +/- 0.002 mas/pixels prior to 2015 April 13
 * 9.971 +/- 0.004 +/- 0.001 mas/pixels after 2015 April 13
 
-### <a name="cite"></a> Acknowledgements
+### Acknowledgements <a id="cite"></a> 
 
 Please cite Yelda et al. 2010 and Service et al., submitted when using these distortion solutions.
 
