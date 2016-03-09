@@ -41,8 +41,13 @@ The values of beta are:
 
 Here are two examples of how this angle offset should be applied:
 
-> **Example 1: ** For ROTPOSN - INSTANGL = 0, rotate your NIRC2 image by 0.252° clockwise to get North up.
+> *Example 1:* For ROTPOSN - INSTANGL = 0, rotate your NIRC2 image by 0.252° clockwise to get North up.
 
-> **Example 2: ** For a specified PA (ROTPOSN-INSTANGL) of α, rotate your NIRC2 image by α - 0.252° counterclockwise to get North up.
+> *Example 2:* For a specified PA (ROTPOSN-INSTANGL) of α, rotate your NIRC2 image by α - 0.252° counterclockwise to get North up.
 
 See [Yelda et al. 2010](https://ui.adsabs.harvard.edu/#abs/2010ApJ...725..331Y/abstract) for more details.
+
+### Plate Scale
+
+* 9.952 +/- 0.002 mas/pixels prior to 2015 April 13
+* 9.971 +/- 0.004 +/- 0.001 mas/pixels after 2015 April 13
