@@ -32,4 +32,15 @@ We thank Shelley Wright for her help with this code.
 Also see notes at: [AstroBetter](http://www.astrobetter.com/wiki/tiki-index.php?page=NIRC2+Distortion+Correction) 
 
 #### Position Angle
+
+The NIRC2 position angle (PA) is defined as the angle of the NIRC2 y-axis on the sky measured East of North. The true NIRC2 PA = ROTPOSN - INSTANGLE - \beta as illustrated below.
 ![NIRC2 Position Angle](https://raw.githubusercontent.com/wiki/jluastro/nirc2_distortion/nirc2_pa.png)
+The values of beta are:
+* 0.252 +/- 0.009 degrees prior to 2015 April 13
+* 0.262 +/- 0.020 degrees after 2015 April 13
+
+Here are two examples of how this angle offset should be applied:
+>* **Example 1: ** For ROTPOSN - INSTANGL = 0, rotate your NIRC2 image by 0.252° clockwise to get North up.
+>* **Example 2: ** For a specified PA (ROTPOSN-INSTANGL) of α, rotate your NIRC2 image by α - 0.252° counterclockwise to get North up.
+
+See [Yelda et al. 2010](https://ui.adsabs.harvard.edu/#abs/2010ApJ...725..331Y/abstract) for more details.
