@@ -11,7 +11,7 @@ This is intended to be a repository for NIRC2 distortion solutions. Please submi
 
 ***
 
-#### NIRC2 Narrow Camera Distortion Solution - post 2015 April 13<a name="dist_post2015"></a> 
+#### <a name="dist_post2015"></a> NIRC2 Narrow Camera Distortion Solution - post 2015 April 13
 
 See Service et al., submitted for details on solution construction. 
 
