@@ -32,5 +32,4 @@ We thank Shelley Wright for her help with this code.
 Also see notes at: [AstroBetter](http://www.astrobetter.com/wiki/tiki-index.php?page=NIRC2+Distortion+Correction) 
 
 #### Position Angle
-
-
+![NIRC2 Position Angle](https://raw.githubusercontent.com/wiki/jluastro/nirc2_distortion/nirc2_pa.png)
