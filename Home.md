@@ -2,6 +2,8 @@
 
 This is intended to be a repository for NIRC2 distortion solutions. Please submit and issue or email jessica.lu [at] hawaii.edu with questions.
 
+* [Cite](#Acknowledgements)
+
 ***
 
 #### <a name="dist_post2015"></a> NIRC2 Narrow Camera Distortion Solution - post 2015 April 13
