@@ -54,7 +54,7 @@ See [Yelda et al. 2010](https://ui.adsabs.harvard.edu/#abs/2010ApJ...725..331Y/a
 * 9.952 +/- 0.002 mas/pixels prior to 2015 April 13
 * 9.971 +/- 0.004 +/- 0.001 mas/pixels after 2015 April 13
 
-### Acknowledgements <a id="cite"></a> 
+### Acknowledgements <a name="cite" id="cite"></a> 
 
 Please cite Yelda et al. 2010 and Service et al., submitted when using these distortion solutions.
 
