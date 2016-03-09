@@ -26,7 +26,7 @@ Note, all files above are zipped FITS files with 1024 x 1024 arrays containing a
 
 #### Correcting Distortion
 
-Python code to undistort individual frames using the IRAF package drizzle: nirc2dewarp.py (Last updated: 2010 Nov. 20) 
+Python code to undistort individual frames using the IRAF package drizzle: [nirc2dewarp.py](https://github.com/jluastro/nirc2_distortion/blob/master/nirc2dewarp.py) (Last updated: 2010 Nov. 20) 
 We thank Shelley Wright for her help with this code. 
 
 Also see notes at: [AstroBetter](http://www.astrobetter.com/wiki/tiki-index.php?page=NIRC2+Distortion+Correction) 
