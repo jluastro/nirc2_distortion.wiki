@@ -2,11 +2,16 @@
 
 This is intended to be a repository for NIRC2 distortion solutions. Please submit and issue or email jessica.lu [at] hawaii.edu with questions.
 
-* [Cite](#cite)
+#### Table of Contents
+* [Solution - Post 2015 April 13](#dist_post2015)
+* [Solution - Pre 2015 April 13](#dist_pre2015)
+* [Position Angle](#pos_angle)
+* [Plate Scale](#scale)
+* [Cite](Home#cite)
 
 ***
 
-#### <a name="dist_post2015"></a> NIRC2 Narrow Camera Distortion Solution - post 2015 April 13
+#### NIRC2 Narrow Camera Distortion Solution - post 2015 April 13<a name="dist_post2015"></a> 
 
 See Service et al., submitted for details on solution construction. 
 
@@ -15,7 +20,7 @@ See Service et al., submitted for details on solution construction.
 * [Distortion Uncertainty in X](https://github.com/jluastro/nirc2_distortion/blob/master/nirc2_distort_Xerr_resid_post20150413_v1.fits)
 * [Distortion Uncertainty in Y](https://github.com/jluastro/nirc2_distortion/blob/master/nirc2_distort_Yerr_resid_post20150413_v1.fits)
 
-#### <a name="dist_pre2015"></a> NIRC2 Narrow Camera Distortion Solution - pre 2015 April 13
+#### NIRC2 Narrow Camera Distortion Solution - pre 2015 April 13<a name="dist_pre2015"></a> 
 
 See [Yelda et al. 2010](https://ui.adsabs.harvard.edu/#abs/2010ApJ...725..331Y/abstract) for details on solution construction. 
 
@@ -26,14 +31,14 @@ See [Yelda et al. 2010](https://ui.adsabs.harvard.edu/#abs/2010ApJ...725..331Y/a
 
 Note, all files above are zipped FITS files with 1024 x 1024 arrays containing a map of the distortion. Within the distortion maps, each pixel specifies the required shift (in pixels) to undistort a NIRC2 image. Uncertainty maps include both statistical measurement error and residual systematic error, which has a magnitude of 0.1 pix.
 
-#### <a name="correct_dist"></a> Correcting Distortion
+#### Correcting Distortion<a name="correct_dist"></a> 
 
 Python code to undistort individual frames using the IRAF package drizzle: [nirc2dewarp.py](https://github.com/jluastro/nirc2_distortion/blob/master/nirc2dewarp.py) (Last updated: 2010 Nov. 20) 
 We thank Shelley Wright for her help with this code. 
 
 Also see notes at: [AstroBetter](http://www.astrobetter.com/wiki/tiki-index.php?page=NIRC2+Distortion+Correction) 
 
-#### <a name="pos_angle"></a> Position Angle
+#### Position Angle <a name="pos_angle"></a> 
 
 The NIRC2 position angle (PA) is defined as the angle of the NIRC2 y-axis on the sky measured East of North. The true NIRC2 PA = ROTPOSN - INSTANGLE - \beta as illustrated below.
 ![NIRC2 Position Angle](https://raw.githubusercontent.com/wiki/jluastro/nirc2_distortion/nirc2_pa.png)
@@ -49,7 +54,7 @@ Here are two examples of how this angle offset should be applied:
 
 See [Yelda et al. 2010](https://ui.adsabs.harvard.edu/#abs/2010ApJ...725..331Y/abstract) for more details.
 
-### <a name="scale"></a> Plate Scale
+### Plate Scale <a name="scale"></a> 
 
 * 9.952 +/- 0.002 mas/pixels prior to 2015 April 13
 * 9.971 +/- 0.004 +/- 0.001 mas/pixels after 2015 April 13
